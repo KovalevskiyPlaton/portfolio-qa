@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Портфолио QA-инженера | Иван Иванов</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Оверлей для мобильного меню -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Шапка с бургер-меню -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="#" class="logo">QA Portfolio</a>
+                
+                <!-- Бургер-меню (видно только на мобильных) -->
+                <div class="burger-menu" id="burgerMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <!-- Навигационные ссылки -->
+                <div class="nav-links" id="navLinks">
+                    <a href="#about" onclick="closeMenu()">Обо мне</a>
+                    <a href="#skills" onclick="closeMenu()">Навыки</a>
+                    <a href="#projects" onclick="closeMenu()">Проекты</a>
+                    <a href="#contact" onclick="closeMenu()">Контакты</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main class="container">
+        <!-- Hero секция с двумя колонками -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Ковалевский Платон Вячеславович</h1>
+                    <p class="subtitle">QA Инженер</p>
+                    <p>Специализируюсь на полном цикле тестирования: от составления тестовой документации до автоматизации тестов. Имею опыт работы с веб и мобильными приложениями.</p>
+                    <p>Глубокое понимание процессов тестирования.</p>
+                    <a href="#projects" class="cta-button">Смотреть проекты</a>
+                </div>
+                <div class="hero-photo">
+                    <img src="https://lh3.googleusercontent.com/d/15hY54X-zS2N6dL8EhQBDn2z9piUzpKfZ=w1000?authuser=0" alt="Мое фото">
+                </div>
+            </div>
+        </section>
+
+        <!-- Обо мне -->
+        <section id="about" class="section">
+            <h2 class="section-title">Обо мне</h2>
+            <p>Опытный QA-инженер с глубоким пониманием процессов тестирования. Специализируюсь на веб и мобильных приложениях.</p>
+            <p style="margin-top: 15px;">Владею современными инструментами тестирования, умею работать с баг-трекинговыми системами, составлять тестовую документацию и автоматизировать тесты. Постоянно совершенствую свои навыки и изучаю новые технологии.</p>
+        </section>
+
+        <!-- Навыки -->
+        <section id="skills" class="section">
+            <h2 class="section-title">Технические навыки</h2>
+            <div class="skills-container">
+                <!-- Первые 4 видимых навыка -->
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <h3>Ручное тестирование</h3>
+                        <p>Функциональное, интеграционное, регрессионное</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Test Cases & Checklists</h3>
+                        <p>Составление тестовой документации</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Bug Reports (Jira)</h3>
+                        <p>Детальные отчеты об ошибках</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>API Testing (Postman)</h3>
+                        <p>Тестирование REST API, автоматизация</p>
+                    </div>
+                </div>
+                
+                <!-- Скрытые навыки (открываются по клику) -->
+                <div class="hidden-skills" id="hiddenSkills">
+                    <div class="skill-card">
+                        <h3>SQL & Databases</h3>
+                        <p>Работа с базами данных, сложные запросы</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Git & Version Control</h3>
+                        <p>Контроль версий, ветвление</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>DevTools & Debugging</h3>
+                        <p>Отладка, анализ сетевых запросов</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Mobile Testing</h3>
+                        <p>Тестирование Android приложений</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Test Automation</h3>
+                        <p>Автоматизация тестов (Selenium) на python</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Performance Testing</h3>
+                        <p>Нагрузочное тестирование (JMeter)</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Security Testing</h3>
+                        <p>Базовое тестирование безопасности</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>HTML</h3>
+                        <p>Семантическая верстка, доступность</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>CSS</h3>
+                        <p>Адаптивный дизайн, Flexbox/Grid</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>SASS</h3>
+                        <p>Препроцессор CSS, миксины, переменные</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>JavaScript</h3>
+                        <p>Основы, DOM, асинхронное программирование</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>React</h3>
+                        <p>Компоненты, хуки, управление состоянием</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>React-redux</h3>
+                        <p>Управление состоянием приложения</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>Python</h3>
+                        <p>Основы программирования, скрипты</p>
+                    </div>
+                    <div class="skill-card">
+                        <h3>ООП (Python)</h3>
+                        <p>Классы, объекты, наследование</p>
+                    </div>
+                </div>
+                
+                <!-- Кнопка аккордеона -->
+                <button class="skills-toggle" id="skillsToggle">
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- Проекты -->
+        <section id="projects" class="section">
+            <h2 class="section-title">Проекты</h2>
+            
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Итоговый проект: Интернет-магазин</h3>
+                    <p>Комплексное тестирование интернет-магазина. Работа включала тестирование требований и спецификаций, оформление баг-репортов, разработку тестовых сценариев, углублённую проверку форм авторизации и регистрации, 
+                        сквозное тестирование ключевого пользовательского сценария (от добавления товара в корзину до оплаты заказа), регрессионное тестирование, анализ уязвимостей безопасности и тестирование API сервиса.</p>
+                    <div class="project-tags">
+                        <span class="tag">Web Application</span>
+                        <span class="tag">API Testing</span>
+                        <span class="tag">Regression testing</span>
+                    </div>
+                     <!-- Кнопки для 1-го проекта -->
+                    <div class="project-buttons">
+                        <a href="https://ru.yougile.com/board/l1275xzjiw7p" class="project-button" target="_blank">
+                            <i class="fas fa-external-link-alt"></i>
+                            Посмотреть проект
+                        </a>
+                        <a href="https://docs.google.com/spreadsheets/d/1LyXimdsftumuLMFVgrW-RSYCe13arw3E/edit?usp=sharing&ouid=109657002033457674674&rtpof=true&sd=true" class="project-button secondary" target="_blank">
+                            <i class="fab fa-google-drive"></i>
+                            Приемочное тестирование
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Проект по автоматизации тестирования сайта Pizzeria</h3>
+                    <p>Разработка и внедрение фреймворка автоматизированного тестирования для сайта пиццерии на языке Python. Проект включал создание автотестов для ключевых пользовательских сценариев — от добавления 
+                        товара в корзину до успешного оформления и валидации заказа. Для реализации использовался стек технологий: Python в связке с Selenium WebDriver для управления браузером и фреймворк PyTest 
+                        для организации тестов. Результаты тестирования визуализировались в виде детализированных и наглядных отчетов с помощью системы Allure Reports.</p>
+                    <div class="project-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Selenium</span>
+                        <span class="tag">Automation</span>
+                        <span class="tag">Web Testing</span>
+                    </div>
+                    <!-- Кнопки для 2-го проекта -->
+                    <div class="project-buttons">
+                        <a href="https://github.com/KovalevskiyPlaton/python-autotests-basic-finally-work" class="project-button" target="_blank">
+                            <i class="fas fa-external-link-alt"></i>
+                            Посмотреть проект
+                        </a>
+                        <a href="https://docs.google.com/document/d/1uHsFqIcdoYse4ufvZGWdcv9VpM8I-TdQ/edit?usp=sharing&ouid=109657002033457674674&rtpof=true&sd=true" class="project-button secondary" target="_blank">
+                            <i class="fab fa-google-drive"></i>
+                            Тест-кейсы
+                        </a>
+                        <a href="https://docs.google.com/spreadsheets/d/1bip6fspmHHP4xyR9mI3CJrZlCwjTNf_c/edit?usp=sharing&ouid=109657002033457674674&rtpof=true&sd=true" class="project-button secondary" target="_blank">
+                            <i class="fab fa-google-drive"></i>
+                            Баг-репорты
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Мобильное приложение для кино и сериалов</h3>
+                    <p>Полный цикл тестирования мобильного приложения для поиска, просмотра информации и управления коллекциями фильмов и сериалов. Работа включала тестирование стабильности работы в фоновом режиме, 
+                        проверку функциональности при различных состояниях сети (Wi-Fi, 3G/4G, оффлайн), тестирование пользовательского интерфейса (UI) и его корректного отображения на различных устройствах и разрешениях 
+                        экранов с использованием эмуляторов в Android Studio</p>
+                    <div class="project-tags">
+                        <span class="tag">Android</span>
+                        <span class="tag">Manual Testing</span>
+                    </div>
+                    <!-- Кнопки для 3-го проекта -->
+                    <div class="project-buttons">
+                        <a href="https://ru.yougile.com/board/s4j6atma214i" class="project-button" target="_blank">
+                            <i class="fas fa-external-link-alt"></i>
+                            Посмотреть проект
+                        </a>
+                        <a href="https://docs.google.com/spreadsheets/d/1icRZDcpaefZsW9hgkc8IyYWKyxqb3ck2/edit?usp=sharing&ouid=109657002033457674674&rtpof=true&sd=true" class="project-button secondary" target="_blank">
+                            <i class="fab fa-google-drive"></i>
+                            Тест-кейсы
+                        </a>
+                        <a href="https://docs.google.com/document/d/1uPUKvWcxbaXB_avDXIeqPnRWjPITsqeA/edit?usp=sharing&ouid=109657002033457674674&rtpof=true&sd=true" class="project-button secondary" target="_blank">
+                            <i class="fas fa-file-alt"></i>
+                            Заключение
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Персональное портфолио (Frontend-разработка)</h3>
+                    <p>Результат трёхлетнего периода (2021 – 2024 гг.) целенаправленного самостоятельного обучения и практики в области frontend-разработки. Работа включает глубокое освоение и применение ключевых
+                         веб-технологий: вёрстка на HTML, стилизация с использованием CSS и препроцессора SASS, программирование интерактивных элементов на JavaScript, а также разработка динамических пользовательских интерфейсов 
+                         с помощью библиотек React и менеджера состояния React-Redux.</p>
+                    <div class="project-tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">REACT</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                    <!-- Кнопки для 4-го проекта -->
+                    <div class="project-buttons">
+                        <a href="https://kovalevskiyplaton.github.io/portfoli-lastprod-v3/" class="project-button" target="_blank">
+                            <i class="fas fa-external-link-alt"></i>
+                            Посмотреть проект
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Контакты -->
+        <section id="contact" class="section">
+            <h2 class="section-title">Контакты</h2>
+            <div class="contact-links">
+                <a href="mailto:example@email.com" class="contact-link">
+                    <i class="fas fa-envelope"></i>
+                    <span>soulshon@mail.ru</span>
+                </a>
+                <a href="https://github.com/KovalevskiyPlaton" class="contact-link" target="_blank">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub профиль</span>
+                </a>
+                <a href="https://web.telegram.org/k/#7302655209" class="contact-link" target="_blank">
+                    <i class="fab fa-telegram"></i>
+                    <span>Telegram</span>
+                </a>
+                <a href="tel:+79787936493" class="contact-link">
+                    <i class="fas fa-phone"></i>
+                    <span>+7 (978) 793-64-93</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Портфолио QA-инженера.</p>
+            <p>Адаптировано под все устройства от 320px</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
